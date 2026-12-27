@@ -4,11 +4,11 @@ A CAD model of a robotic arm with a two-finger claw, designed to grab and move e
 
 | Claw open | Claw closed |
 |---|---|
-| ![Arm with the claw open](images/arm-claw-open.png) | ![Arm with the claw closed](images/arm-claw-closed.png) |
+| ![Arm with the claw open](arm-claw-open.png) | ![Arm with the claw closed](arm-claw-closed.png) |
 
 ## How the claw works
 
-![Close-up of the claw gears](images/claw-gears.png)
+![Close-up of the claw gears](claw-gears.png)
 
 1. A worm (the threaded part at the side) turns a gear underneath the top plate.
 2. That gear shares a shaft with the small gear on top, so they turn together.
@@ -20,7 +20,7 @@ The fingers are open frames with cross-bracing instead of solid blocks, which us
 
 ## The arm
 
-![Arm without the claw](images/arm-only.png)
+![Arm without the claw](arm-only.png)
 
 - Round base plate mounted on a square block
 - Two bolted pivot joints, at the bottom and middle of the arm
